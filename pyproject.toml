@@ -3,7 +3,7 @@ name = "lange-python"
 version = "0.10.0"
 description = "A bundeld set of tools, clients for the lange-suite of tools and more."
 authors = [
-    { name = "contact@robertlange.me" }
+    { name = "hey@robertlange.me" }
 ]
 readme = "README.md"
 requires-python = ">=3.11"
